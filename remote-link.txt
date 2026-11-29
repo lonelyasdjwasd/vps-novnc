@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://push-impaired-consists-nowhere.trycloudflare.com/vnc.html
+URL       : https://lasting-circuit-joins-magnificent.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-11-29 05:40:54
+Created   : 2026-11-29 18:32:59
 =======================================================
