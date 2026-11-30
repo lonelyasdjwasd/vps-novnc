@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://lasting-circuit-joins-magnificent.trycloudflare.com/vnc.html
+URL       : https://commit-repair-casting-profession.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-11-29 18:32:59
+Created   : 2026-11-30 01:49:59
 =======================================================
