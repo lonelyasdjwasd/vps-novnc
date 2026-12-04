@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://vitamin-thinking-locks-mix.trycloudflare.com/vnc.html
+URL       : https://longitude-campbell-poet-functions.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-12-04 08:48:56
+Created   : 2026-12-04 18:45:58
 =======================================================
